@@ -1,0 +1,29 @@
+# Ignore user documents in the input/output folders
+convent_DOCX_to_MD/input_docx/*
+!convent_DOCX_to_MD/input_docx/.gitkeep
+
+convent_DOCX_to_MD/output_md/*
+!convent_DOCX_to_MD/output_md/.gitkeep
+
+convent_MD_to_DOCX/input_md/*
+!convent_MD_to_DOCX/input_md/.gitkeep
+
+convent_MD_to_DOCX/output_docx/*
+!convent_MD_to_DOCX/output_docx/.gitkeep
+
+# Python standard ignores
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# IDE files
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
